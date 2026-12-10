@@ -1,5 +1,7 @@
 # Festival Builder
 
+[![Festival Builder: the 3D mainstage editor with lighting rig, LED screen and line arrays](docs/screenshot.png)](https://vcc-march-06.vercel.app)
+
 > A four-step interactive tool that lets anyone design an imaginary music festival: curate a lineup, sculpt a 3D mainstage in the browser, place the venue on Google Maps, and export a poster. Built with Next.js 15, React Three Fiber and a Zustand store.
 
 **Live:** [vcc-march-06.vercel.app](https://vcc-march-06.vercel.app)
